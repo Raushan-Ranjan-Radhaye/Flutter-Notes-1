@@ -1,0 +1,1 @@
+- [x] Remove SizedBox(width: 100) from main.dart to allow RoundedBtn natural sizing and fix overlap

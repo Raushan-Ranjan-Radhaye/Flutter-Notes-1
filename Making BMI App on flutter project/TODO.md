@@ -1,0 +1,7 @@
+- Fix 'BIM' typo to 'BMI'
+- Add TextField for feet input
+- Add TextField for inches input
+- Add ElevatedButton to calculate BMI
+- Add result state variable
+- Implement calculateBMI function
+- Display BMI result
